@@ -1,4 +1,4 @@
-# DUaH with Fixed Noisy Labels
+# DUaH
 
 This directory contains the DUaH implementation adapted to the common noisy
 label evaluation protocol.

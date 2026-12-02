@@ -1,0 +1,3 @@
+# Large precomputed feature files
+/_datasets/fp_embed_dbase_cifar.npy
+/_datasets/fp_embed_dbase_nuswide.npy

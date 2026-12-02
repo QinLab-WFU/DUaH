@@ -1,7 +1,6 @@
 # DUaH
 
-This directory contains the DUaH implementation adapted to the common noisy
-label evaluation protocol.
+This repository contains the implementation of **Deep Uncertainty-aware Hashing via Adaptive Supervision for Image Retrieval with Noisy Labels**
 
 ## Environment
 

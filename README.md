@@ -32,7 +32,7 @@ _datasets/
     └── images/location.ini
 ```
 
-## Fixed NRCH noisy labels
+## Noisy labels
 
 The code reads fixed dataset-level PKLs and never generates noise during
 training:
